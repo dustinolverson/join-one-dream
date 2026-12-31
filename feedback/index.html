@@ -213,7 +213,10 @@ footer .legal{border-top:1px solid rgba(201,168,92,.25);margin-top:20px;padding-
 <script>
 (function(){
   var CFG = {"subjectPrefix":"Recruit Feedback","button":"Send my feedback","required":["name","email","overall_rating"],"multi":[]};
-  var ENDPOINT = "https://formsubmit.co/ajax/dustin@olversons.com";
+  // Form delivery: Web3Forms (FormSubmit shut down; formsubmit.co no longer resolves).
+  var ENDPOINT = "https://api.web3forms.com/submit";
+  // Public Web3Forms access key for dustin@olversons.com (public by design, safe in page source).
+  var ACCESS_KEY = "e05aaa1f-c6e1-424c-8199-72ff1680bc20";
   var form = document.getElementById('odForm');
   var btn = document.getElementById('submitBtn');
   var err = document.getElementById('err');
@@ -265,10 +268,14 @@ footer .legal{border-top:1px solid rgba(201,168,92,.25);margin-top:20px;padding-
     var who = (data.name || [data.first_name, data.last_name].filter(Boolean).join(' ') || 'Unknown').trim();
     if(q.get('test')==='1' && !/^TEST/i.test(who)) who = 'TEST - ' + who;
     data.name = who;
-    data._subject = CFG.subjectPrefix + ' – ' + who;
-    data._template = 'table';
-    data._captcha = 'false';
-    if(data.email) data._replyto = data.email;
+    var subject = CFG.subjectPrefix + ' – ' + who;
+    // Web3Forms field names (subject line, sender name, reply-to, honeypot).
+    data.access_key = ACCESS_KEY;
+    data.subject = subject;
+    data.from_name = 'One Dream Realty Group – ' + CFG.subjectPrefix;
+    if(data.email) data.replyto = data.email;
+    data.botcheck = !!(form.elements._honey && form.elements._honey.value);
+    delete data._honey;
     data['Submitted at'] = new Date().toLocaleString('en-US', {timeZone:'America/New_York'}) + ' ET';
     data['Page'] = location.href.split('#')[0];
 
