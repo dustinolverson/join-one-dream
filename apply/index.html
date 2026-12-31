@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Applicant Intake Form | One Dream Realty Group</title>
+<meta name="description" content="Tell One Dream Realty Group about your goals, your background, and what you're looking for in a real estate team.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://dustinolverson.github.io/join-one-dream/apply/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="One Dream Realty Group">
+<meta property="og:title" content="Applicant Intake Form | One Dream Realty Group">
+<meta property="og:description" content="Tell One Dream Realty Group about your goals, your background, and what you're looking for in a real estate team.">
+<meta property="og:image" content="https://dustinolverson.github.io/join-one-dream/thumb.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B2A45;--navy-2:#071D31;--navy-3:#123B5E;--gold:#C9A85C;--gold-2:#E2C98A;--cream:#F5EFE3;--ink:#1B2733;--mute:#6B7684;--line:#E4E0D6;--bg:#FAF8F3;--card:#FFFFFF;--red:#C0392B}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Montserrat,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;margin:0;line-height:1.1;font-weight:600}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+.eyebrow{font-weight:600;letter-spacing:.28em;text-transform:uppercase;font-size:11px;color:var(--gold)}
+.rule{width:56px;height:1px;background:var(--gold);margin:16px 0 22px}
+.top{background:var(--navy-2);border-bottom:1px solid rgba(201,168,92,.35)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.top img{height:58px;width:auto;display:block}
+.top a.back{color:#D9D3C5;text-decoration:none;font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.top a.back:hover{color:var(--gold-2)}
+.hero{position:relative;color:#fff;overflow:hidden;background:var(--navy-2)}
+.hero .bg{position:absolute;inset:0;background:var(--hero-img) center 40%/cover no-repeat;opacity:.36;filter:saturate(.7)}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(100deg,rgba(7,29,49,.96) 0%,rgba(7,29,49,.86) 50%,rgba(7,29,49,.5) 100%)}
+.hero .wrap{position:relative;z-index:1;padding-top:56px;padding-bottom:60px}
+.hero h1{font-size:clamp(38px,5.6vw,64px);font-weight:500}
+.hero h1 em{font-style:italic;color:var(--gold-2)}
+.hero p.lead{font-size:16.5px;color:#D9D3C5;max-width:600px;margin:22px 0 0;line-height:1.7}
+main{padding:48px 0 72px}
+form{background:#fff;border:1px solid var(--line);padding:40px 40px 36px;box-shadow:0 24px 60px rgba(11,42,69,.07);position:relative}
+form:before{content:"";position:absolute;inset:8px;border:1px solid rgba(201,168,92,.35);pointer-events:none}
+.sec{margin:0 0 8px;padding-top:22px;border-top:1px solid var(--line)}
+.sec:first-of-type{border-top:0;padding-top:0}
+.sec h2{font-size:28px;color:var(--navy);font-weight:600;margin-bottom:4px}
+.sec p.sd{margin:0 0 18px;color:var(--mute);font-size:14px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.f{display:flex;flex-direction:column;gap:8px;margin-bottom:18px;min-width:0}
+.f label,.lbl{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--navy)}
+.req{color:var(--gold)}
+.f input[type=text],.f input[type=email],.f input[type=tel],.f input[type=date],.f select,.f textarea{font:inherit;font-size:16px;padding:13px 14px;border:1px solid var(--line);border-radius:0;background:#FDFCF9;color:var(--ink);width:100%}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,168,92,.18)}
+.f textarea{min-height:104px;resize:vertical}
+.hint{font-size:13px;color:var(--mute)}
+.opts{display:flex;gap:10px;flex-wrap:wrap}
+.opts label{display:flex;align-items:center;gap:9px;border:1px solid var(--line);padding:11px 14px;cursor:pointer;font-weight:500;font-size:14px;background:#FDFCF9;line-height:1.35}
+.opts input{accent-color:var(--navy);width:17px;height:17px;margin:0;flex:0 0 auto}
+.opts label:has(input:checked){border-color:var(--gold);background:rgba(201,168,92,.14)}
+.opts.grid2{display:grid;grid-template-columns:1fr 1fr}
+.scale{display:flex;gap:8px;flex-wrap:wrap}
+.scale label{position:relative;flex:1 1 0;min-width:44px}
+.scale input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.scale span{display:flex;align-items:center;justify-content:center;height:48px;border:1px solid var(--line);background:#FDFCF9;font-weight:600;color:var(--navy);font-size:16px}
+.scale label:has(input:checked) span{border-color:var(--gold);background:var(--navy);color:#fff}
+.scale label:has(input:focus-visible) span{box-shadow:0 0 0 3px rgba(201,168,92,.35)}
+.scale-ends{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mute);margin-top:6px}
+.consent{text-transform:none;letter-spacing:0;display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);background:#FDFCF9;padding:14px 16px;margin:6px 0 20px;font-size:14px;cursor:pointer}
+.consent input{accent-color:var(--navy);width:18px;height:18px;margin-top:3px;flex:0 0 auto}
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.btn{display:inline-block;font-family:Montserrat,sans-serif;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:12px;padding:18px 30px;border-radius:2px;text-decoration:none;border:1px solid var(--gold);background:var(--gold);color:var(--navy-2);cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--gold-2)}
+.btn:disabled{opacity:.6;cursor:progress}
+.btn.dark{background:var(--navy);border-color:var(--navy);color:#fff}
+#submitBtn{width:100%}
+.fine{font-size:12.5px;color:var(--mute);margin:16px 0 0;line-height:1.6}
+#err{display:none;color:var(--red);font-weight:600;margin-top:14px;font-size:14.5px}
+.invalid{border-color:var(--red)!important}
+#done{display:none;background:#fff;border:1px solid var(--line);padding:56px 36px;text-align:center;box-shadow:0 24px 60px rgba(11,42,69,.07);position:relative}
+#done:before{content:"";position:absolute;inset:8px;border:1px solid rgba(201,168,92,.35);pointer-events:none}
+#done .check{width:64px;height:64px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:30px;margin:0 auto 20px}
+#done h2{color:var(--navy);font-size:44px;margin-bottom:12px;font-weight:500}
+#done p{color:#33404D;max-width:520px;margin:0 auto 14px}
+footer{background:var(--navy-2);color:#B8C3CF;padding:48px 0 32px;font-size:14px;position:relative}
+footer:before{content:"";position:absolute;left:24px;right:24px;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+footer img{width:140px;display:block;margin-bottom:14px}
+footer a{color:#fff;text-decoration:none;font-weight:500}
+footer .vet{display:flex;align-items:center;gap:14px;border:1px solid rgba(201,168,92,.5);padding:14px 18px;margin-top:22px;color:#C9D2DB;font-size:13.5px;line-height:1.55}
+footer .vet b{display:block;color:var(--gold-2);font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;margin-bottom:3px}
+footer .vet-mark{flex:0 0 auto;width:36px;height:36px;border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold-2);font-size:18px}
+footer .legal{border-top:1px solid rgba(201,168,92,.25);margin-top:20px;padding-top:18px;font-size:12px;color:#7F8C99}
+@media(max-width:640px){.row,.opts.grid2{grid-template-columns:1fr}form{padding:28px 18px 26px}form:before{inset:5px}.wrap{padding:0 16px}.hero .wrap{padding-top:40px;padding-bottom:44px}main{padding:28px 0 48px}.top img{height:46px}.scale label{min-width:40px}.scale.ten label{flex:1 1 16%}}
+
+.hero{--hero-img:url(../img/team-class.jpg)}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap">
+  <a href="../" aria-label="One Dream Realty Group recruiting page"><img src="../logo-white.png" alt="One Dream Realty Group"></a>
+  <a class="back" href="../">← Recruiting page</a>
+</div></div>
+<header class="hero">
+  <div class="bg"></div><div class="veil"></div>
+  <div class="wrap">
+    <div class="eyebrow">One Dream Realty Group · Veteran Owned and Operated · Brokered by eXp Realty</div>
+    <div class="rule"></div>
+    <h1>Applicant <em>intake form</em></h1>
+    <p class="lead">Help us get to know you before we talk: your background, your goals, and what you want from a team. It takes about five minutes, and your answers go straight to Dustin.</p>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <form id="odForm" novalidate>
+      <div class="sec">
+        <h2>About you</h2>
+        <p class="sd">Fields marked * are required.</p>
+        <div class="f"><label for="name">Full name <span class="req">*</span></label><input id="name" name="name" type="text" autocomplete="name" data-label="full name" required></div>
+        <div class="row">
+          <div class="f"><label for="email">Email <span class="req">*</span></label><input id="email" name="email" type="email" autocomplete="email" data-label="a valid email" required></div>
+          <div class="f"><label for="phone">Phone <span class="req">*</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="804-555-0100" data-label="phone" required></div>
+        </div>
+        <div class="f"><label for="city">City / area <span class="req">*</span></label><input id="city" name="city" type="text" placeholder="Richmond, Chesterfield, Henrico, Hanover…" data-label="city / area" required></div>
+      </div>
+
+      <div class="sec">
+        <h2>Your real estate background</h2>
+        <p class="sd">Wherever you are, there's a place to start.</p>
+        <div class="f"><span class="lbl">License status <span class="req">*</span></span>
+          <div class="opts grid2">
+            <label><input type="radio" name="license_status" value="Licensed in Virginia" data-label="license status">Licensed in Virginia</label>
+            <label><input type="radio" name="license_status" value="Licensed in another state">Licensed in another state</label>
+            <label><input type="radio" name="license_status" value="Studying for my license">Studying for my license</label>
+            <label><input type="radio" name="license_status" value="Not started yet">Not started yet</label>
+          </div>
+        </div>
+        <div class="row">
+          <div class="f"><label for="current_brokerage">Current brokerage <span class="hint">(optional)</span></label><input id="current_brokerage" name="current_brokerage" type="text"></div>
+          <div class="f"><label for="years_in_real_estate">Years in real estate <span class="hint">(optional)</span></label>
+            <select id="years_in_real_estate" name="years_in_real_estate">
+              <option value="">Choose one</option>
+              <option>Not licensed yet</option>
+              <option>Under 1 year</option>
+              <option>1–3 years</option>
+              <option>3–5 years</option>
+              <option>5–10 years</option>
+              <option>10+ years</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="sec">
+        <h2>Your why and your goals</h2>
+        <p class="sd">A few sentences is plenty. This helps Dustin prepare for your conversation.</p>
+        <div class="f"><label for="why_real_estate">Why are you interested in real estate? <span class="req">*</span></label><textarea id="why_real_estate" name="why_real_estate" data-label="why you're interested in real estate" required></textarea></div>
+        <div class="f"><label for="why_one_dream">Why do you want to join One Dream Realty Group? <span class="req">*</span></label><textarea id="why_one_dream" name="why_one_dream" data-label="why you want to join One Dream Realty Group" required></textarea></div>
+        <div class="row">
+          <div class="f"><label for="goals_12_month">Your goals for the next 12 months</label><textarea id="goals_12_month" name="goals_12_month"></textarea></div>
+          <div class="f"><label for="goals_long_term">Your long-term goals</label><textarea id="goals_long_term" name="goals_long_term"></textarea></div>
+        </div>
+        <div class="f"><label for="accomplish">What do you want to accomplish, personally and professionally?</label><textarea id="accomplish" name="accomplish" placeholder="For example: more time with family, building a business, serving your community, growing as an investor…"></textarea></div>
+      </div>
+
+      <div class="sec">
+        <h2>What you want from us</h2>
+        <p class="sd">Check everything that matters to you.</p>
+        <div class="f">
+          <div class="opts grid2">
+            <label><input type="checkbox" name="wants" value="Leads">Leads</label>
+            <label><input type="checkbox" name="wants" value="Mentorship">Mentorship</label>
+            <label><input type="checkbox" name="wants" value="Training">Training</label>
+            <label><input type="checkbox" name="wants" value="Transaction support">Transaction support</label>
+            <label><input type="checkbox" name="wants" value="AI workflow tools">AI workflow tools</label>
+            <label><input type="checkbox" name="wants" value="Marketing support">Marketing support</label>
+            <label><input type="checkbox" name="wants" value="Investor / off-market opportunities">Investor / off-market opportunities</label>
+            <label><input type="checkbox" name="wants" value="Accountability and coaching">Accountability and coaching</label>
+            <label><input type="checkbox" name="wants" value="Team culture and community">Team culture and community</label>
+            <label><input type="checkbox" name="wants" value="Keeping my independence">Keeping my independence</label>
+          </div>
+        </div>
+        <div class="f"><label for="wants_other">Anything else you're looking for from us?</label><textarea id="wants_other" name="wants_other"></textarea></div>
+      </div>
+
+      <div class="sec">
+        <h2>How you like to work</h2>
+        <div class="f"><span class="lbl">Preferred work style</span>
+          <div class="opts">
+            <label><input type="radio" name="work_style" value="In person">In person</label>
+            <label><input type="radio" name="work_style" value="Remote">Remote</label>
+            <label><input type="radio" name="work_style" value="Hybrid">Hybrid</label>
+          </div>
+        </div>
+        <div class="row">
+          <div class="f"><label for="availability">Your availability</label><input id="availability" name="availability" type="text" placeholder="Full-time, part-time, evenings/weekends…"></div>
+          <div class="f"><label for="best_time">Best time to reach you</label>
+            <select id="best_time" name="best_time">
+              <option value="">No preference</option>
+              <option>Mornings</option>
+              <option>Afternoons</option>
+              <option>Evenings</option>
+              <option>Text first</option>
+            </select>
+          </div>
+        </div>
+        <div class="f"><label for="anything_else">Anything else you'd like us to know?</label><textarea id="anything_else" name="anything_else" placeholder="Military background, career change, questions about the team or eXp Realty…"></textarea></div>
+      </div>
+
+      <label class="consent"><input type="checkbox" name="consent" value="Yes – agreed to be contacted about joining One Dream Realty Group" data-label="the consent box" required><span>I agree that Dustin Olverson and One Dream Realty Group may contact me by phone, text or email about joining the team. <span class="req">*</span></span></label>
+
+      <input type="hidden" name="form_type" value="Applicant Intake">
+      <input type="hidden" name="source" value="ODRG Applicant Intake Form">
+      <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+      <button class="btn" type="submit" id="submitBtn">Send my application</button>
+      <div id="err" role="alert"></div>
+      <p class="fine">Your answers go straight to Dustin. Reply STOP to any text to opt out. One Dream Realty Group is brokered by eXp Realty.</p>
+    </form>
+
+    <div id="done" role="status">
+      <div class="check">✓</div>
+      <h2>Thank you, <span data-thanks-name></span>.</h2>
+      <p>Your application is in, and Dustin will review it personally. If you'd like to talk sooner, you can book a time below.</p>
+      <a class="btn dark" href="https://scheduler.zoom.us/investment-coaching-dustin/-meet-with-dustin-" target="_blank" rel="noopener">Book a call with Dustin</a>
+      <p class="fine"><a href="../" style="color:var(--navy)">Return to the recruiting page</a></p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="../logo-white.png" alt="One Dream Realty Group">
+    <div><b style="color:#fff;font-family:'Cormorant Garamond',serif;font-size:20px">Dustin Olverson</b><br>Branch Owner &amp; Team Leader, eXp Realty-Richmond</div>
+    <div style="margin-top:6px">717 N Courthouse Road, Suite 101, North Chesterfield, VA 23236 · <a href="mailto:dustin@olversons.com">dustin@olversons.com</a> · <a href="tel:8047201286">804-720-1286</a></div>
+    <div style="margin-top:6px"><a href="../">Back to the One Dream Realty Group recruiting page</a></div>
+    <div class="vet"><span class="vet-mark">★</span><div><b>Veteran Owned and Operated</b>Founded and led by Dustin Olverson, U.S. Army Retired — 25 years of service, First Sergeant.</div></div>
+    <div class="legal">One Dream Realty Group · Veteran Owned and Operated · Brokered by eXp Realty · Licensed in the Commonwealth of Virginia. Team and brokerage program details are subject to the written agreements and may change.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var CFG = {"subjectPrefix":"Applicant Intake","button":"Send my application","required":["name","email","phone","city","license_status","why_real_estate","why_one_dream","consent"],"multi":["wants"]};
+  var ENDPOINT = "https://formsubmit.co/ajax/dustin@olversons.com";
+  var form = document.getElementById('odForm');
+  var btn = document.getElementById('submitBtn');
+  var err = document.getElementById('err');
+  var done = document.getElementById('done');
+
+  // Prefill from URL query params, e.g. ?name=Jane%20Doe&email=jane@example.com
+  var q = new URLSearchParams(location.search);
+  var alias = {first_name:'name', full_name:'name', appointment_date:'date'};
+  form.querySelectorAll('input,select,textarea').forEach(function(el){
+    if(!el.name || el.type==='hidden' || el.type==='checkbox' || el.type==='radio') return;
+    var v = q.get(el.name);
+    if(v===null && alias[el.name]) v = q.get(alias[el.name]);
+    if(v===null && el.name==='name' && (q.get('first_name')||q.get('last_name'))) v = [q.get('first_name'),q.get('last_name')].filter(Boolean).join(' ');
+    if(v!==null && v!=='') el.value = v;
+  });
+  if(q.get('name') && form.elements.first_name && !form.elements.first_name.value) form.elements.first_name.value = q.get('name');
+
+  function showErr(msg){ err.textContent = msg; err.style.display='block'; }
+  function label(el){ return el.getAttribute('data-label') || el.name; }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    err.style.display='none';
+    form.querySelectorAll('.invalid').forEach(function(x){x.classList.remove('invalid')});
+    var missing = [];
+    CFG.required.forEach(function(n){
+      var els = form.querySelectorAll('[name="'+n+'"]');
+      var ok = false, first = els[0];
+      els.forEach(function(el){
+        if(el.type==='checkbox' || el.type==='radio'){ if(el.checked) ok = true; }
+        else if(el.value.trim()!=='') ok = true;
+      });
+      if(first && first.type==='email' && ok && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(first.value.trim())) ok = false;
+      if(!ok){ missing.push(first); }
+    });
+    if(missing.length){
+      missing.forEach(function(el){ if(el.type!=='checkbox' && el.type!=='radio') el.classList.add('invalid'); });
+      showErr('Please complete: ' + missing.map(label).join(', ') + '.');
+      var box = missing[0].closest('.f') || missing[0];
+      box.scrollIntoView({behavior:'smooth', block:'center'});
+      return;
+    }
+    if(form.elements._honey && form.elements._honey.value){ return; }
+
+    var fd = new FormData(form);
+    var data = {};
+    fd.forEach(function(v,k){ if(data[k]!==undefined){ data[k] += ', ' + v; } else { data[k] = v; } });
+    CFG.multi.forEach(function(n){ if(data[n]===undefined) data[n] = ''; });
+    var who = (data.name || [data.first_name, data.last_name].filter(Boolean).join(' ') || 'Unknown').trim();
+    if(q.get('test')==='1' && !/^TEST/i.test(who)) who = 'TEST - ' + who;
+    data.name = who;
+    data._subject = CFG.subjectPrefix + ' – ' + who;
+    data._template = 'table';
+    data._captcha = 'false';
+    if(data.email) data._replyto = data.email;
+    data['Submitted at'] = new Date().toLocaleString('en-US', {timeZone:'America/New_York'}) + ' ET';
+    data['Page'] = location.href.split('#')[0];
+
+    btn.disabled = true; btn.textContent = 'Sending…';
+    fetch(ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify(data)})
+      .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return {status:r.status, j:j}; }); })
+      .then(function(res){
+        var ok = res.j && (res.j.success === true || res.j.success === 'true');
+        if(!ok){
+          var m = (res.j && res.j.message) || '';
+          if(/activat/i.test(m)) throw new Error('activation');
+          throw new Error(m || ('HTTP ' + res.status));
+        }
+        form.style.display = 'none';
+        done.style.display = 'block';
+        var nm = done.querySelector('[data-thanks-name]');
+        if(nm) nm.textContent = who.replace(/^TEST - /,'').split(' ')[0];
+        done.scrollIntoView({behavior:'smooth', block:'center'});
+      })
+      .catch(function(){
+        showErr("Something didn't go through, so your answers were not sent. Please try again, or email Dustin at dustin@olversons.com or text 804-720-1286.");
+        btn.disabled = false; btn.textContent = CFG.button;
+        err.scrollIntoView({behavior:'smooth', block:'center'});
+      });
+  });
+})();
+</script>
+</body>
+</html>
